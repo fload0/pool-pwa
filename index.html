@@ -148,8 +148,8 @@
       Antworte AUSSCHLIESSLICH im folgenden JSON-Format ohne weiteren Text oder Markdown-Block:
       {"chlor": 1.0, "ph": 7.2}`;
 
-      // Endpoint für Gemini 1.5 Flash
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
+      // Ändere diese Zeile in der Funktion analyzeImage():
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`;
 
       try {
         const response = await fetch(url, {
